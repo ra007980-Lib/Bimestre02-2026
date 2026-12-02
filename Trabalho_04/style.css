@@ -1,0 +1,303 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #29253b;
+    background: #fbf8f3;
+}
+
+.navbar {
+    background: #fbf8f3;
+    padding: 17px 0;
+    border-bottom: 1px solid #eee7df;
+}
+
+.navbar-brand {
+    color: #29253b;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.navbar-brand:hover {
+    color: #29253b;
+}
+
+.marca {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    margin-right: 7px;
+    border-radius: 9px;
+    color: white;
+    background: #e8785d;
+    font-size: 13px;
+}
+
+.nav-link {
+    color: #625d6d;
+    margin-left: 18px;
+}
+
+.nav-link:hover {
+    color: #e8785d;
+}
+
+.capa {
+    padding: 78px 0 82px;
+    background: #29253b;
+    color: white;
+}
+
+.etiqueta {
+    display: inline-block;
+    color: #f3a18b;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 17px;
+}
+
+.capa h1 {
+    font-size: 50px;
+    line-height: 1.12;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.capa h1 em {
+    color: #f39a80;
+    font-style: normal;
+}
+
+.capa .lead {
+    max-width: 510px;
+    color: #d5d0dc;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 27px;
+}
+
+.btn-coral {
+    background: #e8785d;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn-coral:hover {
+    background: #d9654b;
+    color: white;
+}
+
+.btn-coral span {
+    margin-left: 12px;
+}
+
+.bloco-destaque {
+    background: #f1e8dc;
+    color: #29253b;
+    padding: 31px;
+    border-radius: 8px;
+    max-width: 360px;
+    margin-left: auto;
+    box-shadow: 12px 12px 0 #514a64;
+}
+
+.icone-livro {
+    width: 47px;
+    height: 47px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: #e8785d;
+    color: white;
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+.mini-titulo {
+    color: #bd604d;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.bloco-destaque h2 {
+    font-size: 27px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.bloco-destaque p:not(.mini-titulo) {
+    color: #6e6871;
+    line-height: 1.6;
+}
+
+.linha-decorativa {
+    height: 3px;
+    width: 55px;
+    background: #e8785d;
+    margin: 22px 0 13px;
+}
+
+.bloco-destaque small {
+    color: #817887;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.perguntas-section {
+    padding: 85px 0;
+}
+
+.escura {
+    color: #c86650;
+}
+
+.texto-lateral h2 {
+    font-size: 34px;
+    line-height: 1.2;
+    font-weight: bold;
+    max-width: 340px;
+}
+
+.texto-lateral > p {
+    color: #77717b;
+    line-height: 1.7;
+    margin-top: 18px;
+}
+
+.nota {
+    margin-top: 30px;
+    padding: 16px;
+    background: #f1e8dc;
+    border-left: 4px solid #e8785d;
+    color: #655d69;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.nota strong {
+    color: #d66d53;
+    font-size: 20px;
+    margin-right: 8px;
+}
+
+.lista-perguntas .accordion-item {
+    border: 0;
+    border-bottom: 1px solid #e6ded6;
+    border-radius: 0;
+    background: transparent;
+}
+
+.lista-perguntas .accordion-button {
+    background: transparent;
+    color: #302b40;
+    padding: 22px 12px;
+    font-size: 16px;
+    font-weight: bold;
+    box-shadow: none;
+}
+
+.lista-perguntas .accordion-button:not(.collapsed) {
+    color: #c86650;
+}
+
+.lista-perguntas .accordion-button::after {
+    background-size: 15px;
+}
+
+.numero {
+    color: #e8785d;
+    font-size: 13px;
+    letter-spacing: 1px;
+    margin-right: 18px;
+}
+
+.lista-perguntas .accordion-body {
+    padding: 0 48px 24px;
+    color: #706a74;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+.sobre {
+    padding: 10px 0 80px;
+}
+
+.sobre-caixa {
+    background: #eee7df;
+    padding: 38px;
+    border-radius: 8px;
+    max-width: 850px;
+}
+
+.sobre-caixa .etiqueta {
+    color: #c86650;
+}
+
+.sobre-caixa h2 {
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.sobre-caixa p {
+    max-width: 690px;
+    color: #6e6871;
+    line-height: 1.7;
+    margin: 12px 0 0;
+}
+
+footer {
+    padding: 22px 0;
+    background: #29253b;
+    color: #d5d0dc;
+    font-size: 13px;
+}
+
+footer span {
+    color: #f39a80;
+    margin: 0 5px;
+}
+
+@media (max-width: 767px) {
+    .capa {
+        padding: 55px 0;
+    }
+
+    .capa h1 {
+        font-size: 39px;
+    }
+
+    .bloco-destaque {
+        margin: 15px 0 0;
+    }
+
+    .perguntas-section {
+        padding: 60px 0;
+    }
+
+    .texto-lateral h2 {
+        font-size: 29px;
+    }
+
+    .lista-perguntas .accordion-button {
+        font-size: 14px;
+        padding: 18px 5px;
+    }
+
+    .lista-perguntas .accordion-body {
+        padding-left: 40px;
+    }
+
+    .sobre-caixa {
+        padding: 27px;
+    }
+}
